@@ -1,0 +1,9 @@
+[Unique]
+# 给你在 uniqueitems.txt 里新增的暗金补中文名时，把这行的 uid/英文/简体/繁体改成实际值，
+# 追加到 names109zh.txt 的 [Unique] 段末尾（列之间用 TAB 制表符分隔，不是空格）。
+# uid = 该暗金在 uniqueitems.txt 里的数据行号（从 0 起，跳过 Expansion 分节行，空行不占号）。
+# 例：uid 407 的英文 key 是 GhostFire，则写：
+407	GhostFire	鬼火焰	鬼火焰
+
+[Set]
+# 套装同理，追加到 [Set] 段。

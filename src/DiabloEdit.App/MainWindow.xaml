@@ -1,0 +1,110 @@
+<Window x:Class="DiabloEdit.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:views="clr-namespace:DiabloEdit.App.Views"
+        Title="暗黑2存档编辑器"
+        Width="1240" Height="800" MinWidth="1180" MinHeight="700"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None" AllowsTransparency="True" Background="Transparent"
+        Icon="pack://application:,,,/app.ico"
+        FontFamily="Microsoft YaHei, SimSun" FontSize="13">
+
+  <!-- 根容器：圆角统一在后台按实际尺寸裁剪，内部内容不再遮挡圆角 -->
+  <Border x:Name="RootBorder" CornerRadius="12" Background="{StaticResource WinBg}"
+          BorderBrush="{StaticResource BorderBrush}" BorderThickness="1">
+
+    <Grid>
+      <Grid.RowDefinitions>
+        <RowDefinition Height="36"/>
+        <RowDefinition Height="Auto"/>
+        <RowDefinition Height="*"/>
+        <RowDefinition Height="26"/>
+      </Grid.RowDefinitions>
+
+      <!-- 标题栏：菜单与标题同处一行，整行可拖动 -->
+      <Border Grid.Row="0" Background="{StaticResource PanelBg}"
+              BorderBrush="{StaticResource BorderBrush}" BorderThickness="0,0,0,1"
+              MouseLeftButtonDown="OnTitleBarDrag">
+        <Grid>
+          <!-- 应用图标：由原 MFC 工程 res\1.ico 移植 -->
+          <Image Width="18" Height="18" Margin="10,0,0,0"
+                 VerticalAlignment="Center" HorizontalAlignment="Left"
+                 RenderOptions.BitmapScalingMode="HighQuality"
+                 Source="pack://application:,,,/app.ico"/>
+          <Menu VerticalAlignment="Center" HorizontalAlignment="Left" Margin="34,0,0,0">
+            <MenuItem x:Name="menuFile" Header="文件">
+              <MenuItem x:Name="miNew" Header="新建" Click="OnFileNew"/>
+              <MenuItem x:Name="miOpen" Header="打开" Click="OnFileOpen"/>
+              <MenuItem x:Name="miSave" Header="保存" Click="OnFileSave"/>
+              <MenuItem x:Name="miSaveAs" Header="另存为" Click="OnFileSaveAs"/>
+              <Separator/>
+              <MenuItem x:Name="miNetCfg" Header="战网路径配置" Click="OnNetConfig"/>
+              <Separator/>
+              <MenuItem x:Name="miExit" Header="退出" Click="OnExit"/>
+            </MenuItem>
+            <MenuItem x:Name="menuView" Header="视图">
+              <MenuItem x:Name="miToolbar" Header="工具栏" IsCheckable="True" IsChecked="True"
+                        Checked="OnToggleToolBar" Unchecked="OnToggleToolBar"/>
+              <MenuItem x:Name="miStatusBar" Header="状态栏" IsCheckable="True" IsChecked="True"
+                        Checked="OnToggleStatusBar" Unchecked="OnToggleStatusBar"/>
+              <Separator/>
+              <MenuItem x:Name="miLanguage" Header="语言">
+                <MenuItem x:Name="miLang1" Header="English" Click="OnLanguage1"/>
+                <MenuItem x:Name="miLang2" Header="简体中文" Click="OnLanguage2"/>
+                <MenuItem x:Name="miLang3" Header="繁體中文" Click="OnLanguage3"/>
+              </MenuItem>
+            </MenuItem>
+            <MenuItem x:Name="menuHelp" Header="帮助">
+              <MenuItem x:Name="miAbout" Header="关于" Click="OnAbout"/>
+            </MenuItem>
+          </Menu>
+
+          <TextBlock x:Name="txtTitle" Text="Diablo Edit" VerticalAlignment="Center"
+                     HorizontalAlignment="Center" Foreground="{StaticResource TextSub}"/>
+
+          <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Top">
+            <Button x:Name="btnMin" Style="{StaticResource CaptionBtn}" Width="46" Height="36"
+                    Content="—" Click="OnMinimize"/>
+            <Button x:Name="btnMax" Style="{StaticResource CaptionBtn}" Width="46" Height="36"
+                    Content="▢" Click="OnMaxRestore"/>
+            <Button x:Name="btnClose" Tag="Close" Style="{StaticResource CaptionBtn}" Width="46" Height="36"
+                    Content="✕" Click="OnCloseWindow"/>
+          </StackPanel>
+        </Grid>
+      </Border>
+
+      <!-- 工具栏 -->
+      <Border x:Name="toolBar" Grid.Row="1" Background="{StaticResource PanelBg2}"
+              BorderBrush="{StaticResource BorderBrush}" BorderThickness="0,0,0,1" Padding="6,4">
+        <StackPanel Orientation="Horizontal">
+          <Button x:Name="tbNew" Content="新建" Width="64" Click="OnFileNew"/>
+          <Button x:Name="tbOpen" Content="打开" Width="64" Click="OnFileOpen"/>
+          <Button x:Name="tbSave" Content="保存" Width="64" Click="OnFileSave"/>
+          <Button x:Name="tbUndo" Content="撤销" Width="64" Click="OnToolbarUndo"/>
+          <Button x:Name="tbReset" Content="关闭" Width="64" Click="OnToolbarReset"/>
+          <Button x:Name="tbSkills" Content="技能" Width="64" Click="OnToolbarSkills"/>
+        </StackPanel>
+      </Border>
+
+      <!-- 内容区：基本信息页内嵌小站/任务子页，顶层不再重复 -->
+      <Grid Grid.Row="2" Background="{StaticResource WinBg}">
+        <TabControl x:Name="mainTab" Margin="6" BorderThickness="0" Background="Transparent">
+          <TabItem x:Name="tabBasic" Header="基本信息">
+            <views:BasicCharInfoView x:Name="basicView"/>
+          </TabItem>
+          <TabItem x:Name="tabItems" Header="物品">
+            <views:CharItemsView x:Name="itemsView"/>
+          </TabItem>
+        </TabControl>
+      </Grid>
+
+      <!-- 状态栏 -->
+      <Border x:Name="statusBar" Grid.Row="3" Background="#181B23"
+              BorderBrush="{StaticResource BorderBrush}" BorderThickness="0,1,0,0">
+        <TextBlock x:Name="statusText" Text="就绪" VerticalAlignment="Center" Margin="10,0"
+                   Foreground="{StaticResource TextSub}" FontSize="12"/>
+      </Border>
+    </Grid>
+  </Border>
+
+</Window>

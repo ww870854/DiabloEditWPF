@@ -1,0 +1,191 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MyProject\\DiabloEditWPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|d:\\myproject\\diabloeditwpf\\src\\diabloedit.app\\views\\basiccharinfoview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|solutionrelative:src\\diabloedit.app\\views\\basiccharinfoview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|d:\\myproject\\diabloeditwpf\\src\\diabloedit.app\\services\\d2constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|solutionrelative:src\\diabloedit.app\\services\\d2constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|d:\\myproject\\diabloeditwpf\\src\\diabloedit.app\\views\\basiccharinfoview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|solutionrelative:src\\diabloedit.app\\views\\basiccharinfoview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|d:\\myproject\\diabloeditwpf\\src\\diabloedit.app\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|solutionrelative:src\\diabloedit.app\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|d:\\myproject\\diabloeditwpf\\src\\diabloedit.app\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|solutionrelative:src\\diabloedit.app\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|d:\\myproject\\diabloeditwpf\\src\\diabloedit.app\\views\\charitemsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|solutionrelative:src\\diabloedit.app\\views\\charitemsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|d:\\myproject\\diabloeditwpf\\src\\diabloedit.app\\dialogs\\newitemdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|solutionrelative:src\\diabloedit.app\\dialogs\\newitemdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|d:\\myproject\\diabloeditwpf\\src\\diabloedit.app\\dialogs\\selectchardialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|solutionrelative:src\\diabloedit.app\\dialogs\\selectchardialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|d:\\myproject\\diabloeditwpf\\src\\diabloedit.app\\dialogs\\skillsdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|solutionrelative:src\\diabloedit.app\\dialogs\\skillsdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|d:\\myproject\\diabloeditwpf\\src\\diabloedit.app\\services\\appstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F04A042-74DC-45AF-BCAD-D917F7C28E65}|src\\DiabloEdit.App\\DiabloEdit.App.csproj|solutionrelative:src\\diabloedit.app\\services\\appstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cde3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppState.cs",
+              "DocumentMoniker": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\Services\\AppState.cs",
+              "RelativeDocumentMoniker": "src\\DiabloEdit.App\\Services\\AppState.cs",
+              "ToolTip": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\Services\\AppState.cs",
+              "RelativeToolTip": "src\\DiabloEdit.App\\Services\\AppState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T11:19:32.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BasicCharInfoView.xaml.cs",
+              "DocumentMoniker": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\Views\\BasicCharInfoView.xaml.cs",
+              "RelativeDocumentMoniker": "src\\DiabloEdit.App\\Views\\BasicCharInfoView.xaml.cs",
+              "ToolTip": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\Views\\BasicCharInfoView.xaml.cs",
+              "RelativeToolTip": "src\\DiabloEdit.App\\Views\\BasicCharInfoView.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwDgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T07:41:08.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "D2Constants.cs",
+              "DocumentMoniker": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\Services\\D2Constants.cs",
+              "RelativeDocumentMoniker": "src\\DiabloEdit.App\\Services\\D2Constants.cs",
+              "ToolTip": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\Services\\D2Constants.cs",
+              "RelativeToolTip": "src\\DiabloEdit.App\\Services\\D2Constants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T07:34:46.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SkillsDialog.xaml",
+              "DocumentMoniker": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\Dialogs\\SkillsDialog.xaml",
+              "RelativeDocumentMoniker": "src\\DiabloEdit.App\\Dialogs\\SkillsDialog.xaml",
+              "ToolTip": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\Dialogs\\SkillsDialog.xaml",
+              "RelativeToolTip": "src\\DiabloEdit.App\\Dialogs\\SkillsDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T04:26:45.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SelectCharDialog.xaml",
+              "DocumentMoniker": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\Dialogs\\SelectCharDialog.xaml",
+              "RelativeDocumentMoniker": "src\\DiabloEdit.App\\Dialogs\\SelectCharDialog.xaml",
+              "ToolTip": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\Dialogs\\SelectCharDialog.xaml",
+              "RelativeToolTip": "src\\DiabloEdit.App\\Dialogs\\SelectCharDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T04:26:41.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NewItemDialog.xaml",
+              "DocumentMoniker": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\Dialogs\\NewItemDialog.xaml",
+              "RelativeDocumentMoniker": "src\\DiabloEdit.App\\Dialogs\\NewItemDialog.xaml",
+              "ToolTip": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\Dialogs\\NewItemDialog.xaml",
+              "RelativeToolTip": "src\\DiabloEdit.App\\Dialogs\\NewItemDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T04:26:35.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "src\\DiabloEdit.App\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\MainWindow.xaml.cs",
+              "RelativeToolTip": "src\\DiabloEdit.App\\MainWindow.xaml.cs",
+              "ViewState": "AgIAALgAAAAAAAAAAAAQwNIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:14:34.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BasicCharInfoView.xaml",
+              "DocumentMoniker": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\Views\\BasicCharInfoView.xaml",
+              "RelativeDocumentMoniker": "src\\DiabloEdit.App\\Views\\BasicCharInfoView.xaml",
+              "ToolTip": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\Views\\BasicCharInfoView.xaml",
+              "RelativeToolTip": "src\\DiabloEdit.App\\Views\\BasicCharInfoView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T09:30:14.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CharItemsView.xaml",
+              "DocumentMoniker": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\Views\\CharItemsView.xaml",
+              "RelativeDocumentMoniker": "src\\DiabloEdit.App\\Views\\CharItemsView.xaml",
+              "ToolTip": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\Views\\CharItemsView.xaml",
+              "RelativeToolTip": "src\\DiabloEdit.App\\Views\\CharItemsView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T09:25:29.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "src\\DiabloEdit.App\\MainWindow.xaml",
+              "ToolTip": "D:\\MyProject\\DiabloEditWPF\\src\\DiabloEdit.App\\MainWindow.xaml",
+              "RelativeToolTip": "src\\DiabloEdit.App\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T07:49:55Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

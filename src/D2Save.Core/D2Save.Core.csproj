@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>D2Save.Core</RootNamespace>
+    <AssemblyName>D2Save.Core</AssemblyName>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <!-- 与 WPF 应用保持一致：关闭固定全球化，使用 Windows NLS，避免区域性创建失败 -->
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <UseNls>true</UseNls>
+  </PropertyGroup>
+
+</Project>

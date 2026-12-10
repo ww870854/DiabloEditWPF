@@ -1,0 +1,183 @@
+# 1.09 符文之语英文名 -> 繁体/简体中文名（自游戏中文TBL提取；未覆盖的符文之语运行时回退英文）
+English	Traditional	Simplified
+Armageddon	毀天滅地	毁天灭地
+Authority	權威	权威
+Beauty	美貌	美貌
+Black	黑色	黑色
+Blood	血腥	血腥
+Bone	法力]
+白骨	法力]
+白骨
+Bramble	荊棘/50PD]
+野薔薇	荆棘/50PD]
+野蔷薇
+Brand	惡魔傷害]
+烙印	恶魔伤害]
+烙印
+Breath of the Dying	死亡呼吸	死亡呼吸
+Broken Promise	破碎的誓言	破碎的誓言
+Call to Arms	戰爭召喚	战争召唤
+Chance	機會	机会
+Chaos	混沌	混沌
+Crescent Moon	魔法吸收]
+新月	魔法吸收]
+新月
+Darkness	黑暗	黑暗
+Daylight	白天	白天
+Death	死神	死神
+Deception	欺暪	欺暪
+Desire	渴望	渴望
+Despair	失望	失望
+Destruction	毀滅	毁灭
+Dragon	屬性]
+飛龍	属性]
+飞龙
+Dread	恐懼	恐惧
+Dream	夢境	梦境
+Duress	強制	强制
+Edge	惡魔傷害/10屬性]
+邊緣	恶魔伤害/10属性]
+边缘
+Enigma	謎團	谜团
+Enlightenment	教化	教化
+Envy	羨慕	羡慕
+Eternity	永恆	永恒
+Faith	狂熱/2Skill]
+信心	狂热/2Skill]
+信心
+Famine	饑荒	饥荒
+Fortitude	剛毅	刚毅
+Fortitudes	网毅(Pet)	网毅(Pet)
+Fury	狂怒	狂怒
+Gloom	幽暗	幽暗
+Glory	榮譽	荣誉
+Hand of Justice	正義之手	正义之手
+Harmony	女武神]
+和諧	女武神]
+和谐
+Hatred	憎恨	憎恨
+Heart of the Oak	橡樹之心	橡树之心
+Heaven's Will	天堂的意識	天堂的意识
+Holy Tears	神聖之淚	神圣之泪
+Holy Thunder	神聖雷擊	神圣雷击
+Honor	榮耀	荣耀
+Humility	謙恭	谦恭
+Hunger	飢餓	饥饿
+Ice	冰凍	冰冻
+Infinity	無限	无限
+Innocence	純潔	纯洁
+Insight	冥思/260ED/250AR/6CS]
+洞察	冥思/260ED/250AR/6CS]
+洞察
+Jealousy	妒忌	妒忌
+Judgement	審判(Pet)	审判(Pet)
+Judgment	審判	审判
+King's Grace	王者的慈悲	王者的慈悲
+Kingslayer	拭王者	拭王者
+Knight's Vigil	騎士的警戒	骑士的警戒
+Last Wish	最後希望	最后希望
+Law	法律	法律
+Lawbringer	庇護所/250遠程防禦]
+執法者	庇护所/250远程防御]
+执法者
+Leaf	葉子	叶子
+Lightning	閃電	闪电
+Lionheart	獅子心	狮子心
+Lore	知識	知识
+Loyalty	忠誠	忠诚
+Lust	慾望	欲望
+Madeness	瘋狂(Pet)	疯狂(Pet)
+Madness	瘋狂	疯狂
+Malice	怨恨	怨恨
+Melody	旋律	旋律
+Memory	記憶	记忆
+Mist	迷霧	迷雾
+Mystery	神秘	神秘
+Myth	神話	神话
+Nadir	天底	天底
+Nature's Kingdom	天然的王國	天然的王国
+Oath	魔法吸收]
+誓約	魔法吸收]
+誓约
+Obedience	遵從	遵从
+Oblivion	湮沒	湮没
+Obsession	著魔	著魔
+Passion	熱情	热情
+Patience	忍耐	忍耐
+Pattern	帕特	帕特
+Peace	和平	和平
+Penitence	懺悔	忏悔
+Peril	危害	危害
+Pestilence	疫病	疫病
+Phoenix	遠程防禦/21火焰吸收]
+鳳凰	远程防御/21火焰吸收]
+凤凰
+Piety	虔誠	虔诚
+Pillar of Faith	信念之柱	信念之柱
+Plague	瘟疫	瘟疫
+Praise	頌揚	颂扬
+Prayer	祈禱	祈祷
+Pride	驕傲	骄傲
+Principle	原理	原理
+Prowess in Battle	戰鬥中的勇氣	战斗中的勇气
+Prudence	謹重	谨重
+Punishment	懲罰	惩罚
+Purity	純潔	纯洁
+Question	疑問	疑问
+Radiance	光輝	光辉
+Rain	法力]
+降雨	法力]
+降雨
+Reason	理由	理由
+Red	鮮紅	鲜红
+Rhyme	押韻	押韵
+Rift	屬性]
+裂縫	属性]
+裂缝
+Sanctuary	聖堂	圣堂
+Serendipity	奇遇	奇遇
+Shadow	影子	影子
+Shadow of Doubt	懷疑之影	怀疑之影
+Silence	寂靜	寂静
+Siren's Song	海妖之歌	海妖之歌
+Smoke	煙霧	烟雾
+Sorrow	哀傷	哀伤
+Spirit	法力上限/8EK/20ENG/250ED]
+精神	法力上限/8EK/20ENG/250ED]
+精神
+Splendor	燦爛	灿烂
+Starlight	星光	星光
+Stealth	隱密	隐密
+Steel	鋼鐵	钢铁
+Still Water	寂靜之水	寂静之水
+Sting	刺傷	刺伤
+Stone	石塊	石块
+Storm	風暴	风暴
+Strength	力量	力量
+Tempest	暴風雨	暴风雨
+Temptation	誘惑	诱惑
+Terror	恐佈	恐布
+Thirst	飢餓	饥饿
+Thought	思維	思维
+Thunder	雷電	雷电
+Time	時間	时间
+Tradition	傳統	传统
+Treachery	背信	背信
+Trust	信任	信任
+Truth	真實	真实
+Unbending Will	堅定意志	坚定意志
+Valor	英勇	英勇
+Vengeance	復仇	复仇
+Venom	毒牙	毒牙
+Victory	勝利	胜利
+Voice	聲音	声音
+Void	虛無	虚无
+War	戰爭	战争
+Water	清水	清水
+Wealth	財富	财富
+Whisper	低語	低语
+White	白色	白色
+Wind	輕風	轻风
+Wings of Hope	希望之翼	希望之翼
+Wisdom	智慧	智慧
+Woe	悲痛	悲痛

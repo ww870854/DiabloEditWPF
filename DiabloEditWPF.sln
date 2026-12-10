@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{90825011-3A9A-4D2F-9C17-143241A5AFAB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "D2Save.Core", "src\D2Save.Core\D2Save.Core.csproj", "{D304708C-F14F-4577-A184-C95C1F2DEDFD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiabloEdit.App", "src\DiabloEdit.App\DiabloEdit.App.csproj", "{8F04A042-74DC-45AF-BCAD-D917F7C28E65}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{7DBD7173-2711-4825-850D-B6D1BF2736FA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "D2Save.Verify", "tests\D2Save.Verify\D2Save.Verify.csproj", "{0A99183F-1D47-472F-A887-62C842CBF338}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D304708C-F14F-4577-A184-C95C1F2DEDFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D304708C-F14F-4577-A184-C95C1F2DEDFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D304708C-F14F-4577-A184-C95C1F2DEDFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D304708C-F14F-4577-A184-C95C1F2DEDFD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F04A042-74DC-45AF-BCAD-D917F7C28E65}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F04A042-74DC-45AF-BCAD-D917F7C28E65}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F04A042-74DC-45AF-BCAD-D917F7C28E65}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F04A042-74DC-45AF-BCAD-D917F7C28E65}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0A99183F-1D47-472F-A887-62C842CBF338}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A99183F-1D47-472F-A887-62C842CBF338}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A99183F-1D47-472F-A887-62C842CBF338}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A99183F-1D47-472F-A887-62C842CBF338}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D304708C-F14F-4577-A184-C95C1F2DEDFD} = {90825011-3A9A-4D2F-9C17-143241A5AFAB}
+		{8F04A042-74DC-45AF-BCAD-D917F7C28E65} = {90825011-3A9A-4D2F-9C17-143241A5AFAB}
+		{0A99183F-1D47-472F-A887-62C842CBF338} = {7DBD7173-2711-4825-850D-B6D1BF2736FA}
+	EndGlobalSection
+EndGlobal

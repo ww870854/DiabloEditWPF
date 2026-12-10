@@ -1,0 +1,39 @@
+﻿# 1.09d 属性名覆盖表：仅列出内置语言表里被错位占用、为空或三档同名的属性ID。
+# 列：属性ID<TAB>英文模板<TAB>简体<TAB>繁体。%+d/%% 为数值/百分号占位符，编辑器会用真实数值替换。
+# 悬浮属性框与“属性修改”列表统一读这里；不在此表的ID沿用内置名。删除本文件则回退内置名。
+# 【v38】速度系 92~106 在游戏里是 fast / faster / fastest 三档独立 stat，旧表把三档写成同一句，
+# 候选列表里看起来像“三条重复”。这里按 ID 逐档正名并补齐此前漏列的中间档，列表里不再重名难辨。
+[Prop]
+83	%+d Amazon Skill Levels	%+d 亚马逊技能等级	%+d 亞馬遜技能等級
+84	%+d Paladin Skill Levels	%+d 圣骑士技能等级	%+d 聖騎士技能等級
+85	%+d Necromancer Skill Levels	%+d 死灵法师技能等级	%+d 死靈法師技能等級
+86	%+d Sorceress Skill Levels	%+d 法师技能等级	%+d 法師技能等級
+87	%+d Barbarian Skill Levels	%+d 野蛮人技能等级	%+d 野蠻人技能等級
+92	%+d%% Increased Attack Speed (I)	%+d%% 提升攻击速度·一档	%+d%% 提升攻擊速度·一檔
+93	%+d%% Increased Attack Speed (II)	%+d%% 提升攻击速度·二档	%+d%% 提升攻擊速度·二檔
+94	%+d%% Increased Attack Speed (III)	%+d%% 提升攻击速度·三档	%+d%% 提升攻擊速度·三檔
+95	%+d%% Faster Run/Walk (I)	%+d%% 高速跑步/行走·一档	%+d%% 高速跑步/行走·一檔
+96	%+d%% Faster Run/Walk (II)	%+d%% 高速跑步/行走·二档	%+d%% 高速跑步/行走·二檔
+97	%+d%% Faster Run/Walk (III)	%+d%% 高速跑步/行走·三档	%+d%% 高速跑步/行走·三檔
+98	%+d%% Faster Hit Recovery (I)	%+d%% 快速打击恢复·一档	%+d%% 快速打擊恢復·一檔
+99	%+d%% Faster Hit Recovery (II)	%+d%% 快速打击恢复·二档	%+d%% 快速打擊恢復·二檔
+100	%+d%% Faster Hit Recovery (III)	%+d%% 快速打击恢复·三档	%+d%% 快速打擊恢復·三檔
+101	%+d%% Faster Block Rate (I)	%+d%% 快速格挡速度·一档	%+d%% 快速格擋速度·一檔
+102	%+d%% Faster Block Rate (II)	%+d%% 快速格挡速度·二档	%+d%% 快速格擋速度·二檔
+103	%+d%% Faster Block Rate (III)	%+d%% 快速格挡速度·三档	%+d%% 快速格擋速度·三檔
+104	%+d%% Faster Cast Rate (I)	%+d%% 高速施展速度·一档	%+d%% 高速施展速度·一檔
+105	%+d%% Faster Cast Rate (II)	%+d%% 高速施展速度·二档	%+d%% 高速施展速度·二檔
+106	%+d%% Faster Cast Rate (III)	%+d%% 高速施展速度·三档	%+d%% 高速施展速度·三檔
+142	%+d%% Fire Absorb	火焰吸收 %+d%%	火焰吸收 %+d%%
+143	%+d Fire Absorb	%+d 火焰吸收（点数）	%+d 火焰吸收（點數）
+144	%+d%% Lightning Absorb	闪电吸收 %+d%%	閃電吸收 %+d%%
+145	%+d Lightning Absorb	%+d 闪电吸收（点数）	%+d 閃電吸收（點數）
+146	%+d%% Magic Absorb	魔法吸收 %+d%%	魔法吸收 %+d%%
+147	%+d Magic Absorb	%+d 魔法吸收（点数）	%+d 魔法吸收（點數）
+148	%+d%% Cold Absorb	寒冰吸收 %+d%%	寒冰吸收 %+d%%
+149	%+d Cold Absorb	%+d 寒冰吸收（点数）	%+d 寒冰吸收（點數）
+179	%+d Druid Skill Levels	%+d 德鲁伊技能等级	%+d 德魯伊技能等級
+180	%+d Assassin Skill Levels	%+d 刺客技能等级	%+d 刺客技能等級
+324	%+d Extra Charges	额外聚气次数 %+d	額外聚氣次數 %+d
+253	Replenishes 1 Quantity in %d Seconds	在 %d 秒内自动恢复数量1	在 %d 秒內自動恢復數量1
+254	Increased Stack Size %+d	额外增加数量 %+d	額外增加數量 %+d

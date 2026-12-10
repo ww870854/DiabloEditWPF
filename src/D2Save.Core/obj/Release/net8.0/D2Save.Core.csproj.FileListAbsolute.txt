@@ -1,0 +1,11 @@
+D:\MyProject\DiabloEditWPF\src\D2Save.Core\bin\Release\net8.0\D2Save.Core.deps.json
+D:\MyProject\DiabloEditWPF\src\D2Save.Core\bin\Release\net8.0\D2Save.Core.dll
+D:\MyProject\DiabloEditWPF\src\D2Save.Core\bin\Release\net8.0\D2Save.Core.pdb
+D:\MyProject\DiabloEditWPF\src\D2Save.Core\obj\Release\net8.0\D2Save.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyProject\DiabloEditWPF\src\D2Save.Core\obj\Release\net8.0\D2Save.Core.AssemblyInfoInputs.cache
+D:\MyProject\DiabloEditWPF\src\D2Save.Core\obj\Release\net8.0\D2Save.Core.AssemblyInfo.cs
+D:\MyProject\DiabloEditWPF\src\D2Save.Core\obj\Release\net8.0\D2Save.Core.csproj.CoreCompileInputs.cache
+D:\MyProject\DiabloEditWPF\src\D2Save.Core\obj\Release\net8.0\D2Save.Core.dll
+D:\MyProject\DiabloEditWPF\src\D2Save.Core\obj\Release\net8.0\refint\D2Save.Core.dll
+D:\MyProject\DiabloEditWPF\src\D2Save.Core\obj\Release\net8.0\D2Save.Core.pdb
+D:\MyProject\DiabloEditWPF\src\D2Save.Core\obj\Release\net8.0\ref\D2Save.Core.dll

@@ -1,0 +1,628 @@
+# 魔法前后缀中文覆盖表（自动从 1.09 中文 String.tbl/ExpansionString.tbl/PatchString.tbl 提取）
+# 行格式： P/S<TAB>英文原词<TAB>中文。P=仅前缀段替换，S=仅后缀段替换，B=两段都换。
+# 程序按内置语言表里的英文原词原位替换，存档前后缀索引无需改动。
+[Prefix]
+Lizard's	蜥蜴之	蜥蜴之
+Snake's	蛇之	蛇之
+Serpent's	海蛇之	海蛇之
+Drake's	德尔克之	德爾克之
+Dragon's	龙之	龍之
+Wyrm's	维特之	維特之
+Great Wyrm's	巨飞龙之	巨飛龍之
+Bahamut's	巴哈姆特之	巴哈姆特之
+Zircon	锆石之	鋯石之
+Jacinth	红锆石之	紅鋯石之
+Turquoise	绿松石之	綠松石之
+Shimmering	闪耀之	閃耀之
+Rainbow	彩虹之	彩虹之
+Scintillating	闪闪发光之	閃閃發光之
+Prismatic	棱镜之	稜鏡之
+Chromatic	多彩之	多彩之
+Azure	天青之	天青之
+Lapis	天蓝之	天藍之
+Cobalt	钴之	鈷之
+Sapphire	蔚蓝之	蔚藍之
+Lapis Lazuli	青金石之	青金石之
+Crimson	枣红之	棗紅之
+Russet	赤楬之	赤楬之
+Garnet	深红之	深紅之
+Ruby	红宝石之	紅寶石之
+Tangerine	红柑之	紅柑之
+Ocher	赭黄之	赭黃之
+Coral	珊瑚之	珊瑚之
+Amber	琥珀之	琥珀之
+Camphor	樟脑之	樟腦之
+Ambergris	龙涎香之	龍涎香之
+Beryl	海蓝之	海藍之
+Viridian	铭绿之	銘綠之
+Jade	翠绿之	翠綠之
+Emerald	祖母绿之	祖母綠之
+Triumphant	成功之	成功之
+Victorious	优胜之	優勝之
+Aureolin	光轮之	光輪之
+Mechanist's	技工之	技工之
+Artificer's	工匠之	工匠之
+Jeweler's	珠宝匠之	珠寶匠之
+Assamic	月精灵之	月精靈之
+Arcadian	田园之	田園之
+Unearthly	超自然之	超自然之
+Astral	星间之	星間之
+Elysian	极乐之	極樂之
+Celestial	天体之	天體之
+Diamond	钻石之	鑽石之
+Fletcher's	制箭者之	製箭者之
+Acrobat's	特技之	特技之
+Harpoonist's	鱼叉手之	魚叉手之
+Bowyer's	制弓匠之	製弓匠之
+Archer's	弓箭手之	弓箭手之
+Gymnast's	体技之	體技之
+Athlete's	竞赛之	競賽之
+Spearmaiden's	女矛手之	女矛手之
+Lancer's	长枪兵之	長槍兵之
+Burning	燃烧之	燃燒之
+Sparking	火光之	火光之
+Chilling	寒意之	寒意之
+Blazing	炎热之	炎熱之
+Volcanic	火山之	火山之
+Charged	充能之	充能之
+Powered	力量十足之	力量十足之
+Freezing	冰冻之	冰凍之
+Glacial	冰冷之	冰冷之
+Hexing	中魔之	中魔之
+Fungal	霉菌之	黴菌之
+Graverobber's	盗墓者之	盜墓者之
+Blighting	枯萎之	枯萎之
+Accursed	诅咒之	詛咒之
+Noxious	有害之	有害之
+Venomous	剧毒之	劇毒之
+Vodoun	雄壮之	雄壯之
+Golemlord's	石魔之王之	石魔之王之
+Lion Branded	狮子烙印之	獅子烙印之
+Captain's	队长之	隊長之
+Preserver's	保护者之	保護者之
+Hawk Branded	老鹰烙印之	老鷹烙印之
+Rose Branded	玫瑰烙印之	玫瑰烙印之
+Commander's	指挥官之	指揮官之
+Marshal's	元帅之	元帥之
+Warder's	主管之	主管之
+Guardian's	守护者之	守護者之
+Expert's	专家之	專家之
+Fanatic	狂信者	狂信者
+Sounding	鸣响之	鳴響之
+Veteran's	老手之	老手之
+Master's	大师之	大師之
+Raging	猛烈之	猛烈之
+Furious	狂怒之	狂怒之
+Resonant	回响之	回響之
+Echoing	回音之	回音之
+Trainer's	训练师之	訓練師之
+Spiritual	精神之	精神之
+Nature's	自然之	自然之
+Caretaker's	看守人之	看守人之
+Keeper's	管理者之	管理者之
+Feral	猛禽之	猛禽之
+Communal	共有之	共有之
+Terra's	尘土之	塵土之
+Gaea's	盖亚之	蓋亞之
+Entrapping	诱骗之	誘騙之
+Mentalist's	心智之	心智之
+Shogukusha's	将军之	將軍之
+Trickster's	诈欺之	詐欺之
+Cunning	冷静之	冷靜之
+Psychic	心灵之	心靈之
+Shadow	阴影之	陰影之
+Sensei's	剑士之	劍士之
+Kenshi's	剑圣之	劍聖之
+Miocene	教化之	教化之
+Oligocene	高贵之	高貴之
+Eocene	正义之	正義之
+Paleocene	忠诚之	忠誠之
+Knave's	恶棍之	惡棍之
+Jack's	少年之	少年之
+Jester's	弄臣之	弄臣之
+Joker's	丑角之	丑角之
+Trump	愚人之	愚人之
+Loud	警告之	警告之
+Calling	召唤之	召喚之
+Yelling	嘶喊之	嘶喊之
+Shouting	狂哮之	狂哮之
+Gritty	磨碎之	磨碎之
+Paradox	矛盾之	矛盾之
+Robineye	知更鸟之眼之	知更鳥之眼之
+Sparroweye	麻雀之眼之	麻雀之眼之
+Falconeye	鹰眼之	鷹眼之
+Hawkeye	目光锐利之	目光銳利之
+Eagleeye	明察秋毫之	明察秋毫之
+Visionary	幻影之	幻影之
+Mnemonic	记忆之	記憶之
+Snowflake	雪白之	雪白之
+Shivering	颤抖之	顫抖之
+Boreal	北风之	北風之
+Hibernal	寒冬之	寒冬之
+Ember	烈火之	烈火之
+Smoldering	闷烧之	悶燒之
+Smoking	烟雾之	煙霧之
+Flaming	燃烧之	燃燒之
+Scorching	浓缩之	濃縮之
+Static	静态之	靜態之
+Glowing	发光之	發光之
+Buzzing	嗡叫之	嗡叫之
+Arcing	弯曲之	彎曲之
+Shocking	震撼之	震撼之
+Septic	腐败之	腐敗之
+Envenomed	险恶之	險惡之
+Corosive	腐蚀之	腐蝕之
+Toxic	剧毒之	劇毒之
+Pestilent	瘟疫之	瘟疫之
+Maiden's	处女之	處女之
+Valkyrie's	女武神之	女武神之
+Monk's	僧人之	僧人之
+Priest's	牧师之	牧師之
+Summoner's	召唤者之	召喚者之
+Necromancer's	死灵法师之	死靈法師之
+Angel's	天使之	天使之
+Arch-Angel's	大天使之	大天使之
+Slayer's	屠杀者之	屠殺者之
+Berserker's	狂战士之	狂戰士之
+Shaman's	巫师之	巫師之
+Hierophant's	祭司之	祭司之
+Magekiller's	法师杀手之	法師殺手之
+Witch-hunter's	女巫猎人之	女巫獵人之
+Compact	密实之	密實之
+Thin	细瘦之	細瘦之
+Dense	密集之	密集之
+Consecrated	净化之	淨化之
+Pure	纯洁之	純潔之
+Sacred	神圣之	神聖之
+Hallowed	圣洁之	聖潔之
+Divine	神性之	神性之
+Pearl	珍珠之	珍珠之
+Red	红之	紅之
+Sanguinary	噬杀之	噬殺之
+Bloody	血腥之	血腥之
+Jagged	锯齿之	鋸齒之
+Forked	分叉之	分叉之
+Serrated	锯齿之	鋸齒之
+Tireless	不倦之	不倦之
+Godly	神之	神之
+Cruel	残忍之	殘忍之
+of Health	生命的	生命的
+of Protection	保护的	保護的
+of Absorption	吸收	吸收
+of Life	生命的	生命的
+of Warding	防避的	防避的
+of the Sentinel	步哨的	步哨的
+of Guarding	守卫的	守衛的
+of Negation	否定的	否定的
+of Piercing	刺穿的	刺穿的
+of Bashing	重击的	重擊的
+of Puncturing	爆破的	爆破的
+of Thorns	刺尖的	刺尖的
+of Spikes	尖刺的	尖刺的
+of Readiness	迅速的	迅速的
+of Alacrity	轻快的	輕快的
+of Swiftness	敏捷的	敏捷的
+of Quickness	快速的	快速的
+of Blocking	格挡的	格擋的
+of Deflecting	偏向的	偏向的
+of the Apprentice	学徒的	學徒的
+of the Magus	马格斯的	馬格斯的
+of Frost	霜的	霜的
+of the Glacier	冰河的	冰河的
+of Warmth	融解的	融解的
+of Flame	火焰的	火焰的
+of Fire	火的	火的
+of Burning	燃烧的	燃燒的
+of Shock	冲击的	衝擊的
+of Lightning	闪电的	閃電的
+of Thunder	雷电的	雷電的
+of Craftsmanship	工匠的	工匠的
+of Quality	品质的	品質的
+of Maiming	残废的	殘廢的
+of Slaying	屠杀的	屠殺的
+of Gore	凝血的	凝血的
+of Carnage	屠杀的	屠殺的
+of Slaughter	残杀的	殘殺的
+of Worth	价值的	價值的
+of Measure	测量的	測量的
+of Excellence	精灵的	精靈的
+of Performance	表现的	表現的
+of Blight	光明的	光明的
+of Venom	毒素的	毒素的
+of Pestilence	瘟疫的	瘟疫的
+of Dexterity	敏捷的	敏捷的
+of Skill	技能的	技能的
+of Accuracy	准确的	準確的
+of Precision	精密的	精密的
+of Perfection	完美的	完美的
+of Balance	平衡的	平衡的
+of Stability	稳定的	穩定的
+of Regeneration	重造的	重造的
+of Regrowth	重生的	重生的
+of Vileness	下流的	下流的
+of Greed	贪婪的	貪婪的
+of Wealth	财富的	財富的
+of Chance	机会的	機會的
+of Fortune	幸运的	幸運的
+of Energy	能源的	能源的
+of the Mind	思想的	思想的
+of Brilliance	才华的	才華的
+of Sorcery	幻术的	幻術的
+of Wizardry	法术的	法術的
+of the Bear	熊的	熊的
+of Light	光明的	光明的
+of Radiance	光彩的	光彩的
+of the Sun	太阳的	太陽的
+of the Jackal	豺狼的	豺狼的
+of the Fox	狐狸的	狐狸的
+of the Wolf	狼的	狼的
+of the Tiger	虎的	虎的
+of the Mammoth	巨大的	巨大的
+of the Colosuss	太阳神的	太陽神的
+of the Leech	妖巫的	妖巫的
+of the Locust	蝗虫的	蝗蟲的
+of the Bat	蝙蝠的	蝙蝠的
+of the Vampire	吸血鬼的	吸血鬼的
+of Defiance	反抗的	反抗的
+of Amelioration	演进的	演進的
+of Remedy	医治的	醫治的
+of Simplicity	简朴的	簡樸的
+of Ease	安逸的	安逸的
+of Strength	力量的	力量的
+of Might	武力的	武力的
+of the Ox	公牛的	公牛的
+of the Giant	巨人的	巨人的
+of the Titan	泰坦的	泰坦的
+of Pacing	步伐的	步伐的
+of Haste	憎恨的	憎恨的
+of Speed	速度的	速度的
+of Life Everlasting	永生的	永生的
+of Anima	和睦的	和睦的
+of Coolness	降温的	降溫的
+of Incombustibility	易燃的	易燃的
+of Amianthus	石绵的	石綿的
+of Fire Quenching	猝灭的	猝滅的
+of Faith	信仰的	信仰的
+of Resistance	阻抗的	阻抗的
+of Insulation	绝缘的	絕緣的
+of Grounding	钻地的	鑽地的
+of the Dynamo	爆发的	爆發的
+of Stoicism	冷静的	冷靜的
+of Warming	温暖的	溫暖的
+of Thawing	解冻的	解凍的
+of the Dunes	沙丘的	沙丘的
+of the Sirocco	热风的	熱風的
+of Desire	欲望的	慾望的
+of Razors	剃刀的	剃刀的
+of Swords	刀剑的	刀劍的
+of Malice	恶意的	惡意的
+of Fervor	白热的	白熱的
+of the Icicle	冰刺的	冰刺的
+of Winter	严冬的	嚴冬的
+of Frigidity	寒冷的	寒冷的
+of Incineration	炽炎的	熾炎的
+of Passion	热情的	熱情的
+of Storms	暴风的	暴風的
+of Ennui	倦怠的	倦怠的
+of Butchery	屠杀的	屠殺的
+of Evisceration	吸精的	吸精的
+of Ire	愤怒的	憤怒的
+of Wrath	怒气的	怒氣的
+of Transcendence	超凡的	超凡的
+of Joyfulness	快乐的	快樂的
+of Bliss	福气的	福氣的
+of Anthrax	炭疽的	炭疽的
+of Envy	嫉妒的	嫉妒的
+of Nirvana	涅槃的	涅槃的
+of Daring	大胆的	大膽的
+of Equilibrium	均衡	均衡
+of Truth	真理的	真理的
+of Revivification	复苏的	復甦的
+of Honor	荣誉的	榮譽的
+of Avarice	贪婪的	貪婪的
+of Luck	好运的	好運的
+[Suffix]
+of Good Luck	幸运的	幸運的
+of Enlightenment	启发的	啟發的
+of Knowledge	知识的	知識的
+of the Squid	乌贼的	烏賊的
+of the Whale	巨鲸的	巨鯨的
+of Substinence	耐久的	耐久的
+of Vita	生命的	生命的
+of Spirit	灵魂的	靈魂的
+of Hope	希望的	希望的
+of the Lamprey	八目鳗的	八目鰻的
+of the Wraith	死灵	死靈
+of Freedom	自由的	自由的
+of Atlus	擎天神的	擎天神的
+of Virility	精气的	精氣的
+of Traveling	传送的	傳送的
+of Acceleration	加速的	加速的
+of Inertia	惯性的	慣性的
+of Self-Repair	自我修护的	自我修護的
+of Fast Repair	回复的	回復的
+of Ages	岁月的	歲月的
+of Replenishing	补充的	補充的
+of Propogation	传播的	傳播的
+of the Kraken	半人马的	半人馬的
+of Memory	记忆的	記憶的
+of the Elephant	巨象的	巨象的
+of Power	力量的	力量的
+of Grace	优雅的 	優雅的 
+of Grace and Power	优雅与力量的	優雅與力量的
+of the Yeti	雪猿的	雪猿的
+of the Phoenix	凤凰的	鳳凰的
+of the Efreeti	火元素的	火元素的
+of the Cobra	眼镜蛇的	眼鏡蛇的
+of the Elements	元素的	元素的
+of Firebolts	火弹的	火彈的
+of Charged Shield	充能弹的	充能彈的
+of Icebolt	冰锥的	冰錐的
+of Frozen Armor	冰封屏障的	冰封屏障的
+of Static Field	静滞场的	靜滯場的
+of Telekinesis	心灵遥感的	心靈遙感的
+of Frost Shield	冷凝盾的	冷凝盾的
+of Ice Blast	冰暴的	冰暴的
+of Blaze	炽热之径的	熾熱之徑的
+of Fire Ball	火球的	火球的
+of Nova	新星的	新星的
+of Nova Shield	新星盾的	新星盾的
+of Shiver Armor	寒颤屏障的	寒顫屏障的
+of Fire Wall	火墙的	火牆的
+of Enchant	附魔的	附魔的
+of Chain Lightning	连锁闪电的	連鎖閃電的
+of Teleport Shield	传送盾的	傳送盾的
+of Glacial Spike	冰河刺的	冰河刺的
+of Meteor	陨石的	隕石的
+of Thunder Storm	雷暴的	雷暴的
+of Energy Shield	能源盾的	能源盾的
+of Blizzard	冰雪暴的	冰雪暴的
+of Chilling Armor	降温防御的	降溫防禦的
+of Hydra Shield	九头蛇盾的	九頭蛇盾的
+of Frozen Orb	冰冻球的	冰凍球的
+of Dawn	破晓的	破曉的
+of Sunlight	阳光的	陽光的
+of Magic Arrows	魔法箭的	魔法箭的
+of Fire Arrows	火焰箭的	火焰箭的
+of Inner Sight	内视的	內視的
+of Jabbing	戳刺的	戳刺的
+of Cold Arrows	冰箭的	冰箭的
+of Multiple Shot	多重箭的	多重箭的
+of Power Strike	威力一击的	威力一擊的
+of Poison Jab	剧毒戳刺的	劇毒戳刺的
+of Exploding Arrows	爆裂箭的	爆裂箭的
+of Slow Missiles	慢速箭的	慢速箭的
+of Impaling Strike	刺爆的	刺爆的
+of Lightning Javelin	闪电镖枪的	閃電鏢槍的
+of Ice Arrows	急冻箭的	急凍箭的
+of Guided Arrows	导引箭的	導引箭的
+of Charged Strike	充能一击的	充能一擊的
+of Plague Jab	瘟疫戳刺的	瘟疫戳刺的
+of Immolating Arrows	牺牲之箭的	犧牲之箭的
+of Fending	击退的	擊退的
+of Freezing Arrows	冻结之箭的	凍結之箭的
+of Lightning Strike	闪电攻击的	閃電攻擊的
+of Lightning Fury	闪电之怒的	閃電之怒的
+of Fire Bolts	火弹的	火彈的
+of Charged Bolts	充能弹的	充能彈的
+of Ice Bolts	冰弹的	冰彈的
+of Frost Novas	霜之新星的	霜之新星的
+of Ice Blasts	冰风暴的	冰風暴的
+of Blazing	炽烈之径的	熾烈之徑的
+of Fire Balls	火球的	火球的
+of Novas	新星的	新星的
+of Fire Walls	火墙的	火牆的
+of Enchantment	火焰强化的	火焰強化的
+of Teleportation	传送的	傳送的
+of Glacial Spikes	冰尖柱的	冰尖柱的
+of Meteors	陨石的	隕石的
+of Blizzards	暴风雪的	暴風雪的
+of Hydras	九头海蛇的	九頭海蛇的
+of Frozen Orbs	冰封球的	冰封球的
+of Amplify Damage	伤害加深的	傷害加深的
+of Teeth	牙的	牙的
+of Bone Armor	白骨装甲的	白骨裝甲的
+of Raise Skeletons	复苏骷髅的	復甦骷髏的
+of Dim Vision	微暗灵视的	微暗靈視的
+of Weaken	削弱的	削弱的
+of Poison Dagger	淬毒匕首的	淬毒匕首的
+of Corpse Explosions	尸爆的	屍爆的
+of Clay Golem Summoning	黏土石魔的	黏土石魔的
+of Iron Maiden	铁处女的	鐵處女的
+of Terror	恐惧的	恐懼的
+of Bone Walls	骨墙的	骨牆的
+of Raise Skeletal Mages	复苏骷髅法师的	復甦骷髏法師的
+of Confusion	迷乱的	迷亂的
+of Life Tap	偷取生命的	偷取生命的
+of Poison Explosion	毒爆的	毒爆的
+of Bone Spears	骨矛的	骨矛的
+of Blood Golem Summoning	鲜血石魔的	鮮血石魔的
+of Attraction	吸引的	吸引的
+of Decrepification	衰老的	衰老的
+of Bone Imprisonment	骨牢的	骨牢的
+of Iron Golem Creation	钢铁石魔的	鋼鐵石魔的
+of Lower Resistance	降低抵抗的	降低抵抗的
+of Poison Novas	剧毒新星的	劇毒新星的
+of Bone Spirits	白骨之魂的	白骨之魂的
+of Fire Golem Summoning	火焰石魔的	火焰石魔的
+of Sacrifice	牺牲的	犧牲的
+of Holy Bolts	圣光弹的	聖光彈的
+of Zeal	热诚的	熱誠的
+of Vengeance	复仇的	復仇的
+of Blessed Hammers	祝福之锤的	祝福之鎚的
+of Conversion	转换的	轉換的
+of Fist of the Heavens	天堂之拳的	天堂之拳的
+of Howling	狂嗥的	狂嗥的
+of Potion Finding	找寻药剂的	找尋葯劑的
+of Taunting	嘲弄的	嘲弄的
+of Shouting	大叫的	大叫的
+of Stunning	击昏的	擊昏的
+of Item Finding	找寻物品的	找尋物品的
+of Concentration	专注的	專注的
+of Battle Cry	战嗥的	戰嗥的
+of Battle Orders	战斗体制的	戰鬥體制的
+of Grim Ward	残酷吓阻的	殘酷嚇阻的
+of War Cry	战斗狂嗥的	戰鬥狂嗥的
+of Battle Command	战斗指挥的	戰鬥指揮的
+of Firestorms	火焰风暴的	火焰風暴的
+of Molten Boulders	融化圆石的	融化圓石的
+of Eruption	火山爆的	火山爆的
+of Cyclone Armor	旋风屏障的	旋風屏障的
+of Twister	小旋风的	小旋風的
+of Volcano	火山的	火山的
+of Tornado	龙卷风的	龍捲風的
+of Armageddon	末日决战的	末日決戰的
+of Hurricane	暴风的	暴風的
+of Damage Amplification	伤害加深的	傷害加深的
+Spawn	复生	復生
+Star	星之	星之
+Bane	克星	剋星
+Crusher	压碎者	壓碎者
+Barb	倒刺	倒刺
+Horn	角	角
+Visage	面貌	面貌
+Visor	面甲	面甲
+Pelt	投掷	投擲
+Wrap	包裹	包裹
+Mantle	披风	披風
+Guard	守护	守護
+Ward	囚房	囚房
+Hand	手	手
+Claw	爪	爪
+Touch	接触	接觸
+Brogues	粗皮鞋	粗皮鞋
+Cord	细绳	細繩
+Coil	线圈	線圈
+Collar	项圈	項圈
+Scarab	圣甲虫	聖甲蟲
+Beast	野兽之	野獸之
+Eagle	老鹰之	老鷹之
+Raven	渡鸟之	渡鳥之
+Viper	蝮蛇之	蝮蛇之
+Ghoul	食尸鬼	食屍鬼
+Skull	骷髅之	骷髏之
+Blood	血之	血之
+Dread	恐惧之	恐懼之
+Doom	毁灭之	毀滅之
+Grim	冷酷之	冷酷之
+Bone	白骨之	白骨之
+Death	死亡之	死亡之
+Storm	暴风之	暴風之
+Rune	符号之	符號之
+Plague	瘟疫之	瘟疫之
+Stone	石块之	石塊之
+Wraith	忿怒之	忿怒之
+Spirit	精神之	精神之
+Demon	恶魔之	惡魔之
+Bramble	野蔷薇之	野薔薇之
+Pain	痛苦之	痛苦之
+Loath	不愿之	不願之
+Glyph	绘画文字之	繪畫文字之
+Imp	小恶魔之	小惡魔之
+Fiend	魔鬼之	魔鬼之
+Hailstone	霰之	霰之
+Gale	狂风之	狂風之
+Dire	悲惨之	悲慘之
+Soul	灵魂之	靈魂之
+Brimstone	硫磺之	硫磺之
+Corpse	尸体	屍體
+Carrion	腐尸之	腐屍之
+Armageddon	末日决战的	末日決戰的
+Havoc	浩劫之	浩劫之
+Bitter	受难之	受難之
+Entropy	幽冥之	幽冥之
+Chaos	混沌之	混沌之
+Order	秩序之	秩序之
+Rule	法规	法規
+Warp	扭曲之	扭曲之
+Rift	破开之	破開之
+Corruption	毁灭之	毀滅之
+The Gnasher	牙齿 The Gnasher	牙齒 The Gnasher
+Deathspade	死亡之铲 Deathspade	死亡之鏟 Deathspade
+Bladebone	肩胛骨 Bladebone	肩胛骨 Bladebone
+Mindrend	切开骷髅 Skull Splitter	切開骷髏 Skull Splitter
+Rakescar	火钩之伤 Rakescar	火鉤之傷 Rakescar
+Fechmars Axe	费屈玛之斧 Axe of Fechmar	費屈瑪之斧 Axe of Fechmar
+Goreshovel	血块之铲 Goreshovel	血塊之鏟 Goreshovel
+The Chieftan	族长 The Chieftain	族長 The Chieftain
+Brainhew	脑袋 Brainhew	腦袋 Brainhew
+The Humongous	巨大无比 Humongous	巨大無比 Humongous
+Iros Torch	衣洛的火炬 Torch of Iro	衣洛的火炬 Torch of Iro
+Maelstromwrath	漩涡 Maelstrom	漩渦 Maelstrom
+Gravenspine	墓穴之脊 Gravenspine	墓穴之脊 Gravenspine
+Umes Lament	乌米的恸哭 Ume's Lament	烏米的慟哭 Ume's Lament
+Felloak	凶猛橡树 Felloak	兇猛橡樹 Felloak
+Knell Striker	敲击丧钟者 Knell Striker	敲擊喪鐘者 Knell Striker
+Rusthandle	腐蚀的把手 Rusthandle	腐蝕的把手 Rusthandle
+Stormeye	暴风眼 Stormeye	暴風眼 Stormeye
+Stoutnail	坚硬的指甲 Stoutnail	堅硬的指甲 Stoutnail
+Crushflange	压碎的凸边 Crushflange	壓碎的凸邊 Crushflange
+Bloodrise	血升 Bloodrise	血昇 Bloodrise
+The Generals Tan Do Li Ga	坦-杜-里-嘎将军 The General's Tan Do Li Ga	坦-杜-裡-嘎將軍 The General's Tan Do Li Ga
+Ironstone	铁石 Ironstone	鐵石 Ironstone
+Bonesob	碎骨 Bonesnap	碎骨 Bonesnap
+Steeldriver	铁制大锤 Steeldriver	鐵製大鎚 Steeldriver
+Rixots Keen	瑞克撒特的挽歌 Rixot's Keen	瑞克撒特的輓歌 Rixot's Keen
+Blood Crescent	血红新月 Blood Crescent	血紅新月 Blood Crescent
+Krintizs Skewer	格林提斯的肉叉 Skewer of Krintiz	格林提斯的肉叉 Skewer of Krintiz
+Gleamscythe	闪耀的镰刀 Gleamscythe	閃耀的鐮刀 Gleamscythe
+Azurewrath	青色忿怒 Azurewrath	青色忿怒 Azurewrath
+Griswolds Edge	格理斯瓦得的锐利 Griswold's Edge	格理斯瓦得的銳利 Griswold's Edge
+Hellplague	地狱瘟疫 Hellplague	地獄瘟疫 Hellplague
+Culwens Point	库尔温的尖端 Culwen's Point	庫爾溫的尖端 Culwen's Point
+Shadowfang	影之牙 Shadowfang	影之牙 Shadowfang
+Soulflay	剥皮灵魂 Soulflay	剝皮靈魂 Soulflay
+Kinemils Awl	金麦尔的锥子 Kinemil's Awl	金麥爾的錐子 Kinemil's Awl
+Blacktongue	黑色之舌 Blacktongue	黑色之舌 Blacktongue
+Ripsaw	粗齿大锯 Ripsaw	粗齒大鋸 Ripsaw
+The Patriarch	族长 The Patriarch	族長 The Patriarch
+Gull	海鸥 Gull	海鷗 Gull
+The Diggler	迪格勒 The Diggler	迪格勒 The Diggler
+The Jade Tan Do	坦杜之玉 The Jade Tan Do	坦杜之玉 The Jade Tan Do
+Irices Shard	妖怪碎片 Spectral Shard	妖怪碎片 Spectral Shard
+The Dragon Chang	张龙 The Dragon Chang	張龍 The Dragon Chang
+Razortine	剃刀之叉 Razortine	剃刀之叉 Razortine
+Bloodthief	血之偷 Bloodthief	血之偷 Bloodthief
+Lance of Yaggai	雅该长矛 Lance of Yaggai	雅該長矛 Lance of Yaggai
+The Tannr Gorerod	坦之血杖 The Tannr Gorerod	坦之血杖 The Tannr Gorerod
+Dimoaks Hew	迪马克之劈砍 Dimoak's Hew	迪馬克之劈砍 Dimoak's Hew
+Steelgoad	铁刺棒 Steelgoad	鐵刺棒 Steelgoad
+Soul Harvest	灵魂采集者 Soul Harvest	靈魂採集者 Soul Harvest
+The Battlebranch	战斗支系 The Battlebranch	戰鬥支系 The Battlebranch
+Woestave	烦恼诗集 Woestave	煩惱詩集 Woestave
+The Grim Reaper	冷酷开膛手 The Grim Reaper	冷酷開膛手 The Grim Reaper
+Bane Ash	祸根之灰 Bane Ash	禍根之灰 Bane Ash
+Serpent Lord	海蛇之王 Serpent Lord	海蛇之王 Serpent Lord
+Lazarus Spire	拉撒罗斯之螺旋 Spire of Lazarus	拉撒羅斯之螺旋 Spire of Lazarus
+The Salamander	火精灵 The Salamander	火精靈 The Salamander
+The Iron Jang Bong	铁检棒 The Iron Jang Bong	鐵檢棒 The Iron Jang Bong
+Pluckeye	勇气之眼 Pluckeye	勇氣之眼 Pluckeye
+Witherstring	凋谢之戒 Witherstring	凋謝之戒 Witherstring
+Rimeraven	渡鸟之爪 Raven Claw	渡鳥之爪 Raven Claw
+Piercerib	萝格之弓 Rogue's Bow	蘿格之弓 Rogue's Bow
+Pullspite	暴风之击 Stormstrike	暴風之擊 Stormstrike
+Wizendraw	凋谢之画 Wizendraw	凋謝之畫 Wizendraw
+Hellclap	作响的地狱 Hellclap	作響的地獄 Hellclap
+Blastbark	爆裂的吠叫 Blastbark	爆裂的吠叫 Blastbark
+Leadcrow	引导乌鸦 Leadcrow	引導烏鴉 Leadcrow
+Ichorsting	灵液之刺 Ichorsting	靈液之刺 Ichorsting
+Hellcast	投掷地狱 Hellcast	投擲地獄 Hellcast
+Doomspittle	毁灭投石者 Doomslinger	毀滅投石者 Doomslinger
+War Bonnet	毕格因的软帽 Biggin's Bonnet	畢格因的軟帽 Biggin's Bonnet
+Tarnhelm	塔因头盔 Tarnhelm	塔因頭盔 Tarnhelm
+Coif of Glory	光荣布帽 Coif of Glory	光榮布帽 Coif of Glory
+Duskdeep	黄昏深处 Duskdeep	黃昏深處 Duskdeep
+Wormskull	温暖骷髅 Wormskull	溫暖骷髏 Wormskull
+Howltusk	怒号长牙 Howltusk	怒號長牙 Howltusk
+Undead Crown	不死皇冠 Undead Crown	不死皇冠 Undead Crown
+The Face of Horror	恐惧之脸 The Face of Horror	恐懼之臉 The Face of Horror
+Greyform	薄暮外观 Greyform	薄暮外觀 Greyform
+Blinkbats Form	眨眼蝙蝠的外观 Blinkbat's Form	眨眼蝙蝠的外觀 Blinkbat's Form
+The Centurion	百夫长 The Centurion	百夫長 The Centurion
+Twitchthroe	抽动的挣扎 Twitchthroe	抽動的掙扎 Twitchthroe
+Darkglow	扩散黑暗 Darkglow	擴散黑暗 Darkglow
+Hawkmail	鹰甲 Hawkmail	鷹甲 Hawkmail
+Sparking Mail	火花之甲 Sparking Mail	火花之甲 Sparking Mail
+Venomsward	毒液牢房 Venom Ward	毒液牢房 Venom Ward
+Iceblink	冰雪眨眼 Iceblink	冰雪眨眼 Iceblink
+Boneflesh	骨肉 Boneflesh	骨肉 Boneflesh
