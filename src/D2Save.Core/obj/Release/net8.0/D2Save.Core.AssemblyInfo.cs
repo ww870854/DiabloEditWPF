@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("D2Save.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+154c7a5cda6305e52d1a0074476e044e73f9c3cc")]
 [assembly: System.Reflection.AssemblyProductAttribute("D2Save.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("D2Save.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

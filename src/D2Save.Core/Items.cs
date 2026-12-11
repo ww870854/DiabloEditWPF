@@ -36,14 +36,22 @@ public sealed class HuffmanTree
         public byte Data;
     }
 
-    /// <summary>原工程 embedded 的简明 Huffman 树编码（内部节点=1、叶子=字符值）。</summary>
+    /// <summary>
+    /// D2R 物品代码 Huffman 树扁平化编码（内部=1、叶子=ASCII、空=0，叶子后跟两个空子）。
+    /// 序列顺序与 d07riv/dschu012 权威解码树一致：先 bit=0 子树(Left)，再 bit=1 子树(Right)。
+    /// 旧表在 j 节点多了一个空内部节点，使右下半树 r/l/a/i/o 与 0/1/4 码字错位。
     public static readonly byte[] Table =
     {
-        1,1,1,1,1,119,0,0,117,0,0,1,1,56,0,0,1,121,0,0,1,53,0,0,1,106,0,0,1,0,0,104,0,0,
-        1,115,0,0,1,1,50,0,0,110,0,0,120,0,0,1,1,1,99,0,0,1,107,0,0,102,0,0,98,0,0,
-        1,1,116,0,0,109,0,0,1,57,0,0,55,0,0,1,32,0,0,1,1,1,1,101,0,0,100,0,0,112,0,0,
-        1,103,0,0,1,1,1,122,0,0,113,0,0,51,0,0,1,118,0,0,54,0,0,1,114,0,0,108,0,0,
-        97,0,0,1,1,49,0,0,1,52,0,0,48,0,0,1,105,0,0,111,0,
+        1,1,1,1,1,119,0,0,117,0,0,1,1,56,0,0,
+        1,121,0,0,1,53,0,0,1,106,0,0,0,104,0,0,
+        1,115,0,0,1,1,50,0,0,110,0,0,120,0,0,1,
+        1,1,99,0,0,1,107,0,0,102,0,0,98,0,0,1,
+        1,116,0,0,109,0,0,1,57,0,0,55,0,0,1,32,
+        0,0,1,1,1,1,101,0,0,100,0,0,112,0,0,1,
+        103,0,0,1,1,1,122,0,0,113,0,0,51,0,0,1,
+        118,0,0,54,0,0,1,1,114,0,0,108,0,0,1,97,
+        0,0,1,1,49,0,0,1,52,0,0,48,0,0,1,105,
+        0,0,111,0,0
     };
 
     private readonly Node _root;
@@ -72,8 +80,10 @@ public sealed class HuffmanTree
             node.Data = c;
             _codes[c] = (code, bits);
         }
-        node.Left = Construct(table, ref index, bits + 1, code + (1u << bits));
-        node.Right = Construct(table, ref index, bits + 1, code);
+        // 编码必须与 ReadData 的选边严格互逆：ReadData 中 bit=1 走 Right、bit=0 走 Left，
+        // 且 WriteBits 按低位先写。因此路径上 Right 这一位为 1（加 1<<bits），Left 为 0。
+        node.Left = Construct(table, ref index, bits + 1, code);
+        node.Right = Construct(table, ref index, bits + 1, code + (1u << bits));
         return node;
     }
 
@@ -762,19 +772,30 @@ public sealed class CD2Item
     public void ReadData(BitReader bs, uint version)
     {
         var raw = bs.Data;
-        Majic = bs.ReadU16();
-        if (Majic != 0x4D4A)
+        var isD2R = D2Version.IsD2R(version);
+        if (isD2R)
         {
-            if (version != 0)
-                throw new D2ParseException($"物品起始标志错误（应为 JM）@ 字节 {bs.BytePos - 2}：它前面的某件物品属性位宽配置有误。");
-            bs.SeekBack(2);
+            // D2R（狱火重生，0x61+）物品头不写 "JM" 魔数，也不写每件物品的版本 DWORD：
+            // 列表头之后直接是 23 位标志位。版本统一取文件头版本。
             Majic = 0x4D4A;
-        }
-        DwVersion = bs.ReadU32();
-        if (!D2Version.IsValidVersion(DwVersion))
-        {
-            bs.SeekBack(4);
             DwVersion = version;
+        }
+        else
+        {
+            Majic = bs.ReadU16();
+            if (Majic != 0x4D4A)
+            {
+                if (version != 0)
+                    throw new D2ParseException($"物品起始标志错误（应为 JM）@ 字节 {bs.BytePos - 2}：它前面的某件物品属性位宽配置有误。");
+                bs.SeekBack(2);
+                Majic = 0x4D4A;
+            }
+            DwVersion = bs.ReadU32();
+            if (!D2Version.IsValidVersion(DwVersion))
+            {
+                bs.SeekBack(4);
+                DwVersion = version;
+            }
         }
         Quest = bs.ReadBool();
         Unknown01 = (byte)bs.ReadBits(3);
@@ -796,7 +817,13 @@ public sealed class CD2Item
         Personalized = bs.ReadBool();
         Unknown07 = bs.ReadBool();
         RuneWord = bs.ReadBool();
-        if (D2Version.IsD2R(DwVersion)) Unknown09 = (byte)bs.ReadBits(8);
+        if (D2Version.IsD2R(DwVersion))
+        {
+            // D2R（0x61+）标志位仍是 32 位：b27_31 共 5 位未知，随后版本字段仅 3 位
+            // （经典版为 5 位未知 + 10 位 WVersion）。版本号无意义，统一存档版本即可。
+            Unknown09 = (byte)bs.ReadBits(5);
+            WVersion = (ushort)bs.ReadBits(3);
+        }
         else { Unknown08 = (byte)bs.ReadBits(5); WVersion = (ushort)bs.ReadBits(10); }
         Location = (byte)bs.ReadBits(3);
         Position = (byte)bs.ReadBits(4);
@@ -893,7 +920,7 @@ public sealed class CD2Item
         bs.WriteBool(Personalized);
         bs.WriteBool(Unknown07);
         bs.WriteBool(RuneWord);
-        if (isD2R) bs.WriteBits(Unknown09, 8);
+        if (isD2R) { bs.WriteBits(Unknown09, 5); bs.WriteBits(WVersion, 3); }
         else { bs.WriteBits(Unknown08, 5); bs.WriteBits(WVersion, 10); }
         bs.WriteBits(Location, 3);
         bs.WriteBits(Position, 4);

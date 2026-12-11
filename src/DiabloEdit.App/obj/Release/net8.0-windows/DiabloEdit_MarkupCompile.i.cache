@@ -11,10 +11,10 @@ false
 TRACE;RELEASE;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
 D:\MyProject\DiabloEditWPF\src\DiabloEdit.App\App.xaml
 121492861867
-346854224954
+345-200351134
 261442103551
 201744420452
 Dialogs\DarkMessageBox.xaml;Dialogs\FoundryDialog.xaml;Dialogs\NetPathDialog.xaml;Dialogs\NewItemDialog.xaml;Dialogs\SelectCharDialog.xaml;Dialogs\SkillsDialog.xaml;MainWindow.xaml;Themes\DarkTheme.xaml;Views\BasicCharInfoView.xaml;Views\CharItemsView.xaml;Views\QuestInfoPanel.xaml;Views\WayPointsPanel.xaml;
 
-False
+True
 

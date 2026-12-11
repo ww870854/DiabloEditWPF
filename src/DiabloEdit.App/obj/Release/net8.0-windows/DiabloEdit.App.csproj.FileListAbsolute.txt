@@ -342,7 +342,6 @@ D:\MyProject\DiabloEditWPF\src\DiabloEdit.App\bin\Release\net8.0-windows\resourc
 D:\MyProject\DiabloEditWPF\src\DiabloEdit.App\bin\Release\net8.0-windows\resources\icons\99.png
 D:\MyProject\DiabloEditWPF\src\DiabloEdit.App\bin\Release\net8.0-windows\resources\txt_source\itemdata.txt
 D:\MyProject\DiabloEditWPF\src\DiabloEdit.App\bin\Release\net8.0-windows\resources\txt_source\language.txt
-D:\MyProject\DiabloEditWPF\src\DiabloEdit.App\bin\Release\net8.0-windows\resources\txt_source\language.txt.bak
 D:\MyProject\DiabloEditWPF\src\DiabloEdit.App\bin\Release\net8.0-windows\resources\txt_source\property.txt
 D:\MyProject\DiabloEditWPF\src\DiabloEdit.App\bin\Release\net8.0-windows\console-debug.cmd
 D:\MyProject\DiabloEditWPF\src\DiabloEdit.App\bin\Release\net8.0-windows\DiabloEdit.exe
@@ -395,3 +394,4 @@ D:\MyProject\DiabloEditWPF\src\DiabloEdit.App\obj\Release\net8.0-windows\refint\
 D:\MyProject\DiabloEditWPF\src\DiabloEdit.App\obj\Release\net8.0-windows\DiabloEdit.pdb
 D:\MyProject\DiabloEditWPF\src\DiabloEdit.App\obj\Release\net8.0-windows\DiabloEdit.App.genruntimeconfig.cache
 D:\MyProject\DiabloEditWPF\src\DiabloEdit.App\obj\Release\net8.0-windows\ref\DiabloEdit.dll
+D:\MyProject\DiabloEditWPF\src\DiabloEdit.App\obj\Release\net8.0-windows\DiabloEdit.App.sourcelink.json

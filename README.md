@@ -1,7 +1,10 @@
 # Diablo Edit 2 — WPF 重写版（源码）
 
-原 C++/MFC 项目《Diablo Edit 2》的 .NET / WPF 分层重写版本。整体思路是把"业务逻辑"与"界面"彻底拆开：
-业务逻辑整层复用为纯 .NET 类库，界面用 XAML 重写。
+原 C++/MFC 项目《[Diablo Edit 2](https://github.com/zhaopuming/diablo_edit)》的 .NET / WPF 分层重写版本。整体思路是把"业务逻辑"与"界面"彻底拆开：
+业务逻辑整层复用为纯 .NET 类库，界面用 XAML 重写，一并修复了1.09d版本存档读写等相关功能。
+
+<img width="1240" height="800" alt="1" src="https://github.com/user-attachments/assets/17f9c28c-644a-4a53-be56-c0c1af58a4e7" />
+<img width="1240" height="800" alt="2" src="https://github.com/user-attachments/assets/cfb7f33a-db75-4192-a563-5b7c3e1a51f4" />
 
 ## 工程结构
 

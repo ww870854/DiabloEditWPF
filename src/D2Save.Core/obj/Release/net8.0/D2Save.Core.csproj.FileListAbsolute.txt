@@ -9,3 +9,4 @@ D:\MyProject\DiabloEditWPF\src\D2Save.Core\obj\Release\net8.0\D2Save.Core.dll
 D:\MyProject\DiabloEditWPF\src\D2Save.Core\obj\Release\net8.0\refint\D2Save.Core.dll
 D:\MyProject\DiabloEditWPF\src\D2Save.Core\obj\Release\net8.0\D2Save.Core.pdb
 D:\MyProject\DiabloEditWPF\src\D2Save.Core\obj\Release\net8.0\ref\D2Save.Core.dll
+D:\MyProject\DiabloEditWPF\src\D2Save.Core\obj\Release\net8.0\D2Save.Core.sourcelink.json

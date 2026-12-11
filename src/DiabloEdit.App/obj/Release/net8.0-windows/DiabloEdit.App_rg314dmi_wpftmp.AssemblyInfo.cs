@@ -11,13 +11,15 @@
 using System;
 using System.Reflection;
 
-[assembly: System.Reflection.AssemblyCompanyAttribute("D2Save.Verify")]
-[assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
+[assembly: System.Reflection.AssemblyCompanyAttribute("DiabloEdit")]
+[assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
-[assembly: System.Reflection.AssemblyProductAttribute("D2Save.Verify")]
-[assembly: System.Reflection.AssemblyTitleAttribute("D2Save.Verify")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+154c7a5cda6305e52d1a0074476e044e73f9c3cc")]
+[assembly: System.Reflection.AssemblyProductAttribute("DiabloEdit")]
+[assembly: System.Reflection.AssemblyTitleAttribute("DiabloEdit")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
+[assembly: System.Runtime.Versioning.TargetPlatformAttribute("Windows7.0")]
+[assembly: System.Runtime.Versioning.SupportedOSPlatformAttribute("Windows7.0")]
 
 // 由 MSBuild WriteCodeFragment 类生成。
 

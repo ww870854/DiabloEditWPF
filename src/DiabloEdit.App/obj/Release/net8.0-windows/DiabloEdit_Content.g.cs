@@ -353,7 +353,6 @@
 [assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("resources/icons/99.png")]
 [assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("resources/txt_source/itemdata.txt")]
 [assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("resources/txt_source/language.txt")]
-[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("resources/txt_source/language.txt.bak")]
 [assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("resources/txt_source/property.txt")]
 
 
